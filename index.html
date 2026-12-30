@@ -719,6 +719,188 @@
       font-weight: 400;
     }
 
+    .sgs-row-btn {
+      width: 100%;
+      background: transparent;
+      border: none;
+      font-family: inherit;
+      text-align: left;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 14px;
+      padding: 12px 6px;
+      border-bottom: 1px solid var(--line);
+      font-size: 14.5px;
+      transition: background-color 0.18s ease;
+    }
+
+    .sgs-row-btn:hover {
+      background: rgba(154, 107, 59, 0.06);
+    }
+
+    .sgs-row-btn .metric {
+      color: var(--ink);
+      font-weight: 500;
+    }
+
+    .sgs-row-btn .val {
+      color: var(--gold-text);
+      font-weight: 600;
+      text-align: right;
+      flex-shrink: 0;
+    }
+
+    .sgs-row-btn .code {
+      display: block;
+      font-size: 11.5px;
+      color: var(--ink-light);
+      font-weight: 400;
+      margin-top: 2px;
+    }
+
+    .sgs-view-tag {
+      display: inline-block;
+      margin-left: 6px;
+      font-size: 11.5px;
+      color: var(--gold-text);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .sgs-thumbs-wrap {
+      margin-top: 20px;
+    }
+
+    .sgs-thumbs-hint {
+      font-size: 12.5px;
+      color: var(--ink-light);
+      margin-bottom: 10px;
+      letter-spacing: 0.04em;
+    }
+
+    .sgs-thumbs {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 10px;
+    }
+
+    .sgs-thumb-btn {
+      background: var(--surface);
+      border: 1px solid var(--line-strong);
+      border-radius: 4px;
+      padding: 4px;
+      cursor: pointer;
+      text-align: center;
+      font-family: inherit;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .sgs-thumb-btn:hover {
+      border-color: var(--gold-dark);
+      transform: translateY(-2px);
+    }
+
+    .sgs-thumb-btn img {
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      object-fit: cover;
+      object-position: top center;
+      background: #FAF6EE;
+    }
+
+    .sgs-thumb-btn span {
+      display: block;
+      font-size: 11px;
+      color: var(--ink);
+      margin-top: 5px;
+      line-height: 1.3;
+    }
+
+    /* SGS Report Lightbox */
+    .lightbox-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(30, 22, 16, 0.78);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 110;
+    }
+
+    .lightbox-backdrop.open {
+      display: flex;
+    }
+
+    .lightbox-card {
+      background: var(--surface);
+      border: 1px solid var(--line-strong);
+      border-radius: 6px;
+      max-width: 680px;
+      width: 100%;
+      max-height: 92vh;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.35);
+    }
+
+    .lightbox-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding: 14px 18px;
+      border-bottom: 1px solid var(--line);
+      background: var(--bg);
+    }
+
+    .lightbox-head strong {
+      font-size: 15px;
+      color: var(--ink);
+      letter-spacing: 0.06em;
+    }
+
+    .lightbox-head small {
+      display: block;
+      font-size: 12px;
+      color: var(--ink-light);
+    }
+
+    .lightbox-body {
+      padding: 14px;
+      overflow-y: auto;
+      background: #F4EFE6;
+      display: flex;
+      justify-content: center;
+    }
+
+    .lightbox-body img {
+      max-width: 100%;
+      max-height: 68vh;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      box-shadow: 0 6px 20px rgba(36, 26, 18, 0.12);
+    }
+
+    .lightbox-foot {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 18px;
+      border-top: 1px solid var(--line);
+      background: var(--surface);
+      gap: 10px;
+    }
+
+    .lightbox-counter {
+      font-size: 12.5px;
+      color: var(--ink-light);
+    }
+
     /* Order Section */
     .order-sec {
       padding: 70px 0 76px;
@@ -1204,6 +1386,10 @@
       .series-tab {
         padding: 12px 10px;
       }
+      .sgs-thumbs {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 8px;
+      }
       .order-card, .bank-card {
         padding: 22px 18px;
       }
@@ -1534,25 +1720,50 @@
             每一批原料皆通過台灣 SGS 專業檢驗，無漂白、無雙氧水、無重金屬檢出，並投保 2,000 萬產品責任險，讓每日入口的純粹有據可查。
           </p>
           <div class="sgs-list">
-            <div class="sgs-row">
+            <button type="button" class="sgs-row-btn" data-sgs-index="0">
               <span class="metric">天然唾液酸含量（HPLC-UV）</span>
-              <span class="val">16.530 g/100g<span class="code">報告編號 AFA25500559</span></span>
-            </div>
-            <div class="sgs-row">
+              <span class="val">16.530 g/100g<span class="code">編號 AFA25500559<span class="sgs-view-tag">查看報告</span></span></span>
+            </button>
+            <button type="button" class="sgs-row-btn" data-sgs-index="1">
               <span class="metric">18 種水解胺基酸總量</span>
-              <span class="val">512,909 ppm<span class="code">報告編號 AFA25403898</span></span>
-            </div>
-            <div class="sgs-row">
+              <span class="val">512,909 ppm<span class="code">編號 AFA25403898<span class="sgs-view-tag">查看報告</span></span></span>
+            </button>
+            <button type="button" class="sgs-row-btn" data-sgs-index="2">
               <span class="metric">重金屬（鉛、砷、鎘、汞）</span>
-              <span class="val">全項未檢出<span class="code">報告編號 AFA25500561</span></span>
-            </div>
-            <div class="sgs-row">
+              <span class="val">全項未檢出<span class="code">編號 AFA25500561<span class="sgs-view-tag">查看報告</span></span></span>
+            </button>
+            <button type="button" class="sgs-row-btn" data-sgs-index="3">
               <span class="metric">二氧化硫（無漂白承諾）</span>
-              <span class="val">未檢出<span class="code">報告編號 AFA25403896</span></span>
-            </div>
-            <div class="sgs-row">
+              <span class="val">未檢出<span class="code">編號 AFA25403896<span class="sgs-view-tag">查看報告</span></span></span>
+            </button>
+            <button type="button" class="sgs-row-btn" data-sgs-index="4">
               <span class="metric">過氧化氫（無雙氧水承諾）</span>
-              <span class="val">未檢出<span class="code">報告編號 AFA25403897</span></span>
+              <span class="val">未檢出<span class="code">編號 AFA25403897<span class="sgs-view-tag">查看報告</span></span></span>
+            </button>
+          </div>
+          <div class="sgs-thumbs-wrap">
+            <div class="sgs-thumbs-hint">點擊下方任一檢驗報告縮圖可放大查閱正本：</div>
+            <div class="sgs-thumbs">
+              <button type="button" class="sgs-thumb-btn" data-sgs-index="0" aria-label="查看唾液酸 SGS 檢驗報告 AFA25500559">
+                <img src="assets/sgs_report_1.jpg" alt="SGS 唾液酸檢驗報告 AFA25500559" loading="lazy" />
+                <span>唾液酸</span>
+              </button>
+              <button type="button" class="sgs-thumb-btn" data-sgs-index="1" aria-label="查看 18 種胺基酸 SGS 檢驗報告 AFA25403898">
+                <img src="assets/sgs_report_2.jpg" alt="SGS 18 種水解胺基酸檢驗報告 AFA25403898" loading="lazy" />
+                <span>18 種胺基酸</span>
+              </button>
+              <button type="button" class="sgs-thumb-btn" data-sgs-index="2" aria-label="查看重金屬 SGS 檢驗報告 AFA25500561">
+                <img src="assets/sgs_report_3.jpg" alt="SGS 重金屬未檢出檢驗報告 AFA25500561" loading="lazy" />
+                <span>重金屬</span>
+              </button>
+              <button type="button" class="sgs-thumb-btn" data-sgs-index="3" aria-label="查看二氧化硫 SGS 檢驗報告 AFA25403896">
+                <img src="assets/sgs_report_4.jpg" alt="SGS 二氧化硫未檢出檢驗報告 AFA25403896" loading="lazy" />
+                <span>二氧化硫</span>
+              </button>
+              <button type="button" class="sgs-thumb-btn" data-sgs-index="4" aria-label="查看過氧化氫 SGS 檢驗報告 AFA25403897">
+                <img src="assets/sgs_report_5.jpg" alt="SGS 過氧化氫未檢出檢驗報告 AFA25403897" loading="lazy" />
+                <span>過氧化氫</span>
+              </button>
             </div>
           </div>
         </div>
@@ -1766,6 +1977,27 @@
       <strong id="stickyPlanTotal">NT$ 21,000</strong>
     </div>
     <a href="#order" class="btn btn-primary btn-sm">立即預約</a>
+  </div>
+
+  <!-- SGS Report Lightbox Modal -->
+  <div id="sgsLightbox" class="lightbox-backdrop" role="dialog" aria-modal="true" aria-labelledby="sgsLightboxTitle">
+    <div class="lightbox-card">
+      <div class="lightbox-head">
+        <div>
+          <strong id="sgsLightboxTitle">SGS 檢驗報告</strong>
+          <small id="sgsLightboxMeta">報告編號</small>
+        </div>
+        <button type="button" id="sgsLightboxClose" class="btn btn-outline btn-sm">關閉</button>
+      </div>
+      <div class="lightbox-body">
+        <img id="sgsLightboxImg" src="" alt="SGS 檢驗報告原檔" />
+      </div>
+      <div class="lightbox-foot">
+        <button type="button" id="sgsPrevBtn" class="btn btn-outline btn-sm">上一份</button>
+        <span id="sgsCounter" class="lightbox-counter">1 / 5</span>
+        <button type="button" id="sgsNextBtn" class="btn btn-outline btn-sm">下一份</button>
+      </div>
+    </div>
   </div>
 
   <!-- Order Confirmation Modal -->
@@ -2010,6 +2242,48 @@
       if (e.key === 'Escape' && confirmModal.classList.contains('open')) {
         confirmModal.classList.remove('open');
       }
+    });
+
+    // SGS Report Lightbox
+    const SGS_REPORTS = [
+      { title: '天然唾液酸含量檢驗報告', meta: 'SGS 報告編號 AFA25500559｜實測 16.530 g/100g（2025/05/16）', src: 'assets/sgs_report_1.jpg' },
+      { title: '18 種水解胺基酸檢驗報告', meta: 'SGS 報告編號 AFA25403898｜總量 512,909 ppm（2025/04/25）', src: 'assets/sgs_report_2.jpg' },
+      { title: '重金屬（鉛、砷、鎘、汞）檢驗報告', meta: 'SGS 報告編號 AFA25500561｜全項未檢出（2025/05）', src: 'assets/sgs_report_3.jpg' },
+      { title: '二氧化硫（無漂白）檢驗報告', meta: 'SGS 報告編號 AFA25403896｜未檢出（2025/04）', src: 'assets/sgs_report_4.jpg' },
+      { title: '過氧化氫（無雙氧水）檢驗報告', meta: 'SGS 報告編號 AFA25403897｜未檢出（2025/04）', src: 'assets/sgs_report_5.jpg' }
+    ];
+    const sgsLightbox = document.getElementById('sgsLightbox');
+    const sgsLightboxTitle = document.getElementById('sgsLightboxTitle');
+    const sgsLightboxMeta = document.getElementById('sgsLightboxMeta');
+    const sgsLightboxImg = document.getElementById('sgsLightboxImg');
+    const sgsCounter = document.getElementById('sgsCounter');
+    let currentSgsIdx = 0;
+
+    function openSgsReport(idx) {
+      currentSgsIdx = (idx + SGS_REPORTS.length) % SGS_REPORTS.length;
+      const item = SGS_REPORTS[currentSgsIdx];
+      sgsLightboxTitle.textContent = item.title;
+      sgsLightboxMeta.textContent = item.meta;
+      sgsLightboxImg.src = item.src;
+      sgsLightboxImg.alt = item.title;
+      sgsCounter.textContent = `${currentSgsIdx + 1} / ${SGS_REPORTS.length}`;
+      sgsLightbox.classList.add('open');
+    }
+
+    document.querySelectorAll('[data-sgs-index]').forEach(el => {
+      el.addEventListener('click', () => openSgsReport(parseInt(el.dataset.sgsIndex, 10)));
+    });
+    document.getElementById('sgsPrevBtn').addEventListener('click', () => openSgsReport(currentSgsIdx - 1));
+    document.getElementById('sgsNextBtn').addEventListener('click', () => openSgsReport(currentSgsIdx + 1));
+    document.getElementById('sgsLightboxClose').addEventListener('click', () => sgsLightbox.classList.remove('open'));
+    sgsLightbox.addEventListener('click', (e) => {
+      if (e.target === sgsLightbox) sgsLightbox.classList.remove('open');
+    });
+    document.addEventListener('keydown', (e) => {
+      if (!sgsLightbox.classList.contains('open')) return;
+      if (e.key === 'Escape') sgsLightbox.classList.remove('open');
+      if (e.key === 'ArrowLeft') openSgsReport(currentSgsIdx - 1);
+      if (e.key === 'ArrowRight') openSgsReport(currentSgsIdx + 1);
     });
   </script>
 </body>

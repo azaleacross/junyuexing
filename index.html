@@ -14,15 +14,16 @@
       --bg-soft: #F2EBE0;
       --surface: #FFFFFF;
       --ink: #543B26;
-      --ink-muted: #6E5947;
-      --ink-light: #8D7864;
+      --ink-muted: #634F3E;
+      --ink-light: #6E5947;
       --gold: #9A6B3B;
-      --gold-dark: #7F552A;
+      --gold-text: #7F552A;
+      --gold-dark: #7A5127;
       --gold-soft: #B6966C;
       --gold-daily: #AD8050;
       --line: rgba(182, 150, 108, 0.35);
       --line-strong: rgba(182, 150, 108, 0.6);
-      --radius: 10px;
+      --radius: 6px;
       --shadow: 0 14px 36px rgba(36, 26, 18, 0.06);
     }
 
@@ -61,12 +62,16 @@
       padding: 0 22px;
     }
 
+    :focus-visible {
+      outline: 2px solid var(--gold-dark);
+      outline-offset: 2px;
+    }
+
     .en-eyebrow {
       font-family: 'Cinzel', serif;
-      font-size: 11px;
-      letter-spacing: 0.26em;
-      color: var(--gold);
-      text-transform: uppercase;
+      font-size: 11.5px;
+      letter-spacing: 0.18em;
+      color: var(--gold-text);
     }
 
     /* Sticky Top Navigation */
@@ -126,12 +131,12 @@
       font-family: 'Noto Serif TC', serif;
       font-size: 14px;
       font-weight: 500;
-      letter-spacing: 0.12em;
+      letter-spacing: 0.1em;
       padding: 12px 24px;
-      border-radius: 999px;
+      border-radius: 4px;
       border: 1px solid transparent;
       cursor: pointer;
-      transition: all 0.22s ease;
+      transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
     }
 
     .btn-primary {
@@ -146,7 +151,7 @@
 
     .btn-outline {
       background: transparent;
-      color: var(--gold);
+      color: var(--gold-text);
       border-color: var(--gold);
     }
 
@@ -214,18 +219,10 @@
 
     .hero-visual {
       position: relative;
-      padding: 10px;
+      padding: 8px;
       border: 1px solid var(--line-strong);
       background: var(--surface);
       box-shadow: var(--shadow);
-    }
-
-    .hero-visual::after {
-      content: "";
-      position: absolute;
-      inset: 5px;
-      border: 1px solid var(--line);
-      pointer-events: none;
     }
 
     .hero-visual img {
@@ -310,21 +307,28 @@
     .series-tabs {
       display: flex;
       justify-content: center;
-      gap: 12px;
-      margin-bottom: 28px;
-      flex-wrap: wrap;
+      gap: 0;
+      margin: 0 auto 30px;
+      max-width: 560px;
+      border-bottom: 1px solid var(--line-strong);
     }
 
     .series-tab {
+      flex: 1;
       font-family: 'Noto Serif TC', serif;
-      background: var(--surface);
-      border: 1px solid var(--line-strong);
+      background: transparent;
+      border: none;
+      border-bottom: 2px solid transparent;
+      margin-bottom: -1px;
       color: var(--ink-muted);
-      padding: 13px 26px;
-      border-radius: 999px;
+      padding: 14px 20px;
       cursor: pointer;
-      transition: all 0.22s ease;
+      transition: color 0.2s ease, border-color 0.2s ease;
       text-align: center;
+    }
+
+    .series-tab:hover {
+      color: var(--ink);
     }
 
     .series-tab strong {
@@ -336,16 +340,18 @@
 
     .series-tab span {
       display: block;
-      font-size: 12px;
-      margin-top: 2px;
-      opacity: 0.85;
+      font-size: 12.5px;
+      margin-top: 3px;
+      color: var(--ink-light);
     }
 
     .series-tab.active {
-      background: var(--gold);
-      border-color: var(--gold);
-      color: #FFFFFF;
-      box-shadow: 0 8px 22px rgba(154, 107, 59, 0.22);
+      border-bottom-color: var(--gold);
+      color: var(--ink);
+    }
+
+    .series-tab.active span {
+      color: var(--gold-text);
     }
 
     .series-banner {
@@ -363,10 +369,10 @@
 
     .series-banner img {
       width: 100%;
-      aspect-ratio: 4 / 3;
-      height: auto;
+      height: 100%;
+      min-height: 240px;
+      max-height: 310px;
       object-fit: cover;
-      object-position: center;
     }
 
     .series-banner-body {
@@ -388,7 +394,7 @@
 
     .series-spec-note {
       font-size: 13px;
-      color: var(--gold);
+      color: var(--gold-text);
       letter-spacing: 0.05em;
       padding-top: 12px;
       border-top: 1px solid var(--line);
@@ -417,10 +423,10 @@
     .coldchain-pill {
       display: inline-block;
       background: transparent;
-      color: var(--gold);
+      color: var(--gold-text);
       font-size: 13px;
-      font-weight: 500;
-      letter-spacing: 0.16em;
+      font-weight: 600;
+      letter-spacing: 0.14em;
       padding: 0;
       margin-bottom: 2px;
     }
@@ -721,8 +727,7 @@
     }
 
     .form-control:focus {
-      outline: none;
-      border-color: var(--gold);
+      border-color: var(--gold-dark);
       background: #FFFFFF;
     }
 
@@ -941,8 +946,20 @@
       .form-grid {
         grid-template-columns: 1fr;
       }
+      .form-control {
+        font-size: 16px;
+      }
       .hero {
-        padding: 32px 0 36px;
+        padding: 24px 0 30px;
+      }
+      .hero-grid {
+        gap: 24px;
+      }
+      .hero-actions .btn {
+        flex: 1 1 100%;
+      }
+      .series-tab {
+        padding: 12px 10px;
       }
       .order-card, .bank-card {
         padding: 22px 18px;
@@ -962,6 +979,16 @@
         justify-content: space-between;
         padding-top: 12px;
         border-top: 1px solid var(--line);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
       }
     }
   </style>
@@ -1003,10 +1030,10 @@
           </div>
         </div>
         <div class="hero-visual">
-          <img src="assets/web_hero_main.jpg" alt="郡月行鮮燉燕窩白瓷碗與 100ml 玻璃瓶實拍" />
+          <img src="assets/web_hero_main.jpg" alt="郡月行鮮燉燕窩白瓷碗實拍" />
           <div class="hero-caption">
             <span>原盞御選・手工乾挑實秤鮮燉</span>
-            <span>30 BOTTLES / MONTH</span>
+            <span>全月 30 瓶・低溫鮮燉</span>
           </div>
         </div>
       </div>
@@ -1064,28 +1091,26 @@
     <section id="plans" class="plans-sec">
       <div class="container">
         <div class="sec-head">
-          <div class="en-eyebrow">MONTHLY SUBSCRIPTION PLANS</div>
           <h2>雙系列 30 日鮮燉月配</h2>
           <p>依您偏好的口感層次與日常預算自由選擇，全系列享有同等 SGS 食安標準與冷鏈免運服務。</p>
         </div>
 
-        <div class="series-tabs" role="tablist">
-          <button class="series-tab active" data-series="premium" type="button">
+        <div class="series-tabs" role="tablist" aria-label="月配系列切換">
+          <button class="series-tab active" data-series="premium" type="button" role="tab" aria-selected="true" aria-controls="panel-premium">
             <strong>原盞御選系列</strong>
             <span>完整長絲彈潤｜NT$ 18,000 起</span>
           </button>
-          <button class="series-tab" data-series="daily" type="button">
+          <button class="series-tab" data-series="daily" type="button" role="tab" aria-selected="false" aria-controls="panel-daily">
             <strong>輕享日常系列</strong>
             <span>細緻滑順好入口｜NT$ 9,000 起</span>
           </button>
         </div>
 
         <!-- Premium Series Panel -->
-        <div id="panel-premium" class="series-panel active">
+        <div id="panel-premium" class="series-panel active" role="tabpanel">
           <div class="series-banner">
-            <img src="assets/web_series_premium.jpg" alt="原盞御選系列白瓷碗與白蘭花實拍" />
+            <img src="assets/web_series_premium.jpg" alt="原盞御選系列白瓷碗實拍" />
             <div class="series-banner-body">
-              <div class="en-eyebrow">PREMIUM NEST SERIES</div>
               <h3>郡月行・原盞御選</h3>
               <p>每一匙，都舀得起完整盞形。手工乾挑完整原盞、每瓶 3g 至 5g 實秤鮮燉，長絲厚實微彈，適合重視口感層次的熟客、孕期與長輩深度補養。</p>
               <div class="series-spec-note">每瓶 100ml 純粹零糖・全月 30 瓶・冷藏賞味 45 天</div>
@@ -1155,11 +1180,10 @@
         </div>
 
         <!-- Daily Series Panel -->
-        <div id="panel-daily" class="series-panel">
+        <div id="panel-daily" class="series-panel" role="tabpanel">
           <div class="series-banner">
-            <img src="assets/web_series_daily.jpg" alt="輕享日常系列晨光玻璃瓶開蓋即飲實拍" />
+            <img src="assets/web_series_daily.jpg" alt="輕享日常系列晨光玻璃瓶與金匙實拍" />
             <div class="series-banner-body">
-              <div class="en-eyebrow">DAILY RITUAL SERIES</div>
               <h3>郡月行・輕享日常</h3>
               <p>每天 300 元起，不用挑日子也能天天喝。質地細緻綿滑、開瓶即飲，專為小資族群與忙碌上班族設計的無負擔 30 日鮮燉月配。</p>
               <div class="series-spec-note">每瓶 100ml 純粹零糖・全月 30 瓶・專屬保冷袋低溫宅配</div>
@@ -1252,8 +1276,7 @@
           <img src="assets/macro_nest.jpg" alt="金匙舀起郡月行鮮燉燕窩近拍" />
         </div>
         <div>
-          <div class="en-eyebrow">VERIFIED SGS LAB TRANSPARENCY</div>
-          <h2 style="font-size: 26px; font-weight: 600; letter-spacing: 0.1em; margin: 8px 0 10px;">五份 SGS 檢驗公開透明</h2>
+          <h2 style="font-size: 26px; font-weight: 600; letter-spacing: 0.1em; margin: 0 0 10px;">五份 SGS 檢驗公開透明</h2>
           <p style="font-size: 14.5px; color: var(--ink-muted);">
             每一批原料皆通過台灣 SGS 專業檢驗，無漂白、無雙氧水、無重金屬檢出，並投保 2,000 萬產品責任險，讓每日入口的純粹有據可查。
           </p>
@@ -1287,7 +1310,6 @@
     <section id="order" class="order-sec">
       <div class="container">
         <div class="sec-head">
-          <div class="en-eyebrow">ONLINE RESERVATION</div>
           <h2>30 日鮮燉月配・線上預約訂購</h2>
           <p>填寫下方預約資訊並送出後，請加入官方 LINE（@491vqjly），由品牌主理人 Julia 親自與您核對款項與鮮燉配送日期。</p>
         </div>
@@ -1440,7 +1462,7 @@
   </footer>
 
   <!-- Order Confirmation Modal -->
-  <div id="confirmModal" class="modal-backdrop" role="dialog" aria-modal="true">
+  <div id="confirmModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
     <div class="modal-box">
       <h3 id="modalTitle">已收到您的月配預約單</h3>
       <p id="modalDesc" style="font-size: 14px; color: var(--ink-muted);">
@@ -1477,9 +1499,13 @@
     // Series Tabs
     document.querySelectorAll('.series-tab').forEach(tab => {
       tab.addEventListener('click', () => {
-        document.querySelectorAll('.series-tab').forEach(t => t.classList.remove('active'));
+        document.querySelectorAll('.series-tab').forEach(t => {
+          t.classList.remove('active');
+          t.setAttribute('aria-selected', 'false');
+        });
         document.querySelectorAll('.series-panel').forEach(p => p.classList.remove('active'));
         tab.classList.add('active');
+        tab.setAttribute('aria-selected', 'true');
         document.getElementById('panel-' + tab.dataset.series).classList.add('active');
       });
     });
@@ -1589,8 +1615,8 @@
             headers: { 'Content-Type': 'text/plain;charset=utf-8' },
             body: JSON.stringify(payload)
           });
-          modalTitle.textContent = '預約單已成功送出！';
-          modalDesc.textContent = '您的訂單已自動建檔。請點擊下方「前往官方 LINE」告知收件人姓名，由主理人 Julia 為您確認鮮燉排程。';
+          modalTitle.textContent = '預約單已傳送';
+          modalDesc.textContent = '預約資料已送往系統。請複製下方摘要並點擊「前往官方 LINE」告知收件人姓名，由主理人 Julia 與您核對建檔與鮮燉排程。';
         } catch (err) {
           modalTitle.textContent = '請改由官方 LINE 完成預約';
           modalDesc.textContent = '網路連線暫時不穩，請先點擊「複製預約摘要」後貼給官方 LINE（@491vqjly），我們將立即為您處理。';
@@ -1625,6 +1651,14 @@
 
     document.getElementById('closeModalBtn').addEventListener('click', () => {
       confirmModal.classList.remove('open');
+    });
+    confirmModal.addEventListener('click', (e) => {
+      if (e.target === confirmModal) confirmModal.classList.remove('open');
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && confirmModal.classList.contains('open')) {
+        confirmModal.classList.remove('open');
+      }
     });
   </script>
 </body>

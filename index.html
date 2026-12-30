@@ -1,0 +1,1631 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>郡月行燕窩｜30 日鮮燉月配・線上預約訂購</title>
+  <meta name="description" content="郡月行燕窩 30 日鮮燉月配方案：原盞御選與輕享日常雙系列，100ml 純水零糖低溫鮮燉，通過 SGS 五項零檢出，享最多 2 次免運冷鏈配送。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Noto+Serif+TC:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #F8F4EC;
+      --bg-soft: #F2EBE0;
+      --surface: #FFFFFF;
+      --ink: #543B26;
+      --ink-muted: #6E5947;
+      --ink-light: #8D7864;
+      --gold: #9A6B3B;
+      --gold-dark: #7F552A;
+      --gold-soft: #B6966C;
+      --gold-daily: #AD8050;
+      --line: rgba(182, 150, 108, 0.35);
+      --line-strong: rgba(182, 150, 108, 0.6);
+      --radius: 10px;
+      --shadow: 0 14px 36px rgba(36, 26, 18, 0.06);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Noto Serif TC', 'Songti TC', serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 22px;
+    }
+
+    .en-eyebrow {
+      font-family: 'Cinzel', serif;
+      font-size: 11px;
+      letter-spacing: 0.26em;
+      color: var(--gold);
+      text-transform: uppercase;
+    }
+
+    /* Sticky Top Navigation */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(248, 244, 236, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+    }
+
+    .brand-link {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+    }
+
+    .brand-link img {
+      width: 38px;
+      height: 38px;
+      object-fit: contain;
+    }
+
+    .brand-title {
+      font-size: 17px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      color: var(--ink);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 26px;
+      font-size: 14px;
+      color: var(--ink-muted);
+      letter-spacing: 0.08em;
+    }
+
+    .nav-links a:hover {
+      color: var(--gold);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-family: 'Noto Serif TC', serif;
+      font-size: 14px;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      padding: 12px 24px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: all 0.22s ease;
+    }
+
+    .btn-primary {
+      background: var(--gold);
+      color: #FFFFFF;
+    }
+
+    .btn-primary:hover {
+      background: var(--gold-dark);
+      transform: translateY(-1px);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--gold);
+      border-color: var(--gold);
+    }
+
+    .btn-outline:hover {
+      background: rgba(154, 107, 59, 0.08);
+    }
+
+    .btn-sm {
+      padding: 8px 18px;
+      font-size: 13px;
+    }
+
+    /* Hero Section */
+    .hero {
+      padding: 56px 0 48px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.02fr 1fr;
+      gap: 44px;
+      align-items: center;
+    }
+
+    .hero-copy h1 {
+      font-size: clamp(28px, 4vw, 40px);
+      font-weight: 600;
+      line-height: 1.38;
+      letter-spacing: 0.08em;
+      margin: 12px 0 18px;
+      color: var(--ink);
+    }
+
+    .hero-lead {
+      font-size: 15.5px;
+      color: var(--ink-muted);
+      margin-bottom: 24px;
+      max-width: 480px;
+    }
+
+    .hero-highlights {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 18px;
+      margin-bottom: 30px;
+      padding-top: 16px;
+      border-top: 1px solid var(--line);
+      font-size: 13.5px;
+      color: var(--ink-muted);
+    }
+
+    .hero-highlights span::before {
+      content: "◆";
+      color: var(--gold-soft);
+      font-size: 9px;
+      margin-right: 7px;
+      vertical-align: 1px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .hero-visual {
+      position: relative;
+      padding: 10px;
+      border: 1px solid var(--line-strong);
+      background: var(--surface);
+      box-shadow: var(--shadow);
+    }
+
+    .hero-visual::after {
+      content: "";
+      position: absolute;
+      inset: 5px;
+      border: 1px solid var(--line);
+      pointer-events: none;
+    }
+
+    .hero-visual img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+    }
+
+    .hero-caption {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 11px 6px 2px;
+      font-size: 12px;
+      color: var(--ink-light);
+      letter-spacing: 0.06em;
+    }
+
+    /* Four Core Pillars */
+    .pillars {
+      padding: 36px 0;
+      background: var(--bg-soft);
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+
+    .pillar-item {
+      text-align: center;
+      padding: 8px 10px;
+    }
+
+    .pillar-icon {
+      width: 44px;
+      height: 44px;
+      margin: 0 auto 12px;
+    }
+
+    .pillar-title {
+      font-size: 15.5px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      margin-bottom: 6px;
+    }
+
+    .pillar-desc {
+      font-size: 13px;
+      color: var(--ink-muted);
+      line-height: 1.65;
+    }
+
+    /* Section Header */
+    .sec-head {
+      text-align: center;
+      margin-bottom: 34px;
+    }
+
+    .sec-head h2 {
+      font-size: clamp(23px, 3vw, 30px);
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      margin: 8px 0 10px;
+    }
+
+    .sec-head p {
+      font-size: 14.5px;
+      color: var(--ink-muted);
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    /* Plans Showcase */
+    .plans-sec {
+      padding: 68px 0 60px;
+    }
+
+    .series-tabs {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 28px;
+      flex-wrap: wrap;
+    }
+
+    .series-tab {
+      font-family: 'Noto Serif TC', serif;
+      background: var(--surface);
+      border: 1px solid var(--line-strong);
+      color: var(--ink-muted);
+      padding: 13px 26px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.22s ease;
+      text-align: center;
+    }
+
+    .series-tab strong {
+      display: block;
+      font-size: 15.5px;
+      letter-spacing: 0.1em;
+      font-weight: 600;
+    }
+
+    .series-tab span {
+      display: block;
+      font-size: 12px;
+      margin-top: 2px;
+      opacity: 0.85;
+    }
+
+    .series-tab.active {
+      background: var(--gold);
+      border-color: var(--gold);
+      color: #FFFFFF;
+      box-shadow: 0 8px 22px rgba(154, 107, 59, 0.22);
+    }
+
+    .series-banner {
+      display: grid;
+      grid-template-columns: 1.05fr 1fr;
+      gap: 28px;
+      align-items: center;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      overflow: hidden;
+      margin-bottom: 26px;
+      box-shadow: var(--shadow);
+    }
+
+    .series-banner img {
+      width: 100%;
+      height: 100%;
+      min-height: 240px;
+      max-height: 310px;
+      object-fit: cover;
+    }
+
+    .series-banner-body {
+      padding: 28px 32px 28px 8px;
+    }
+
+    .series-banner-body h3 {
+      font-size: 22px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      margin: 8px 0 10px;
+    }
+
+    .series-banner-body p {
+      font-size: 14.5px;
+      color: var(--ink-muted);
+      margin-bottom: 14px;
+    }
+
+    .series-spec-note {
+      font-size: 13px;
+      color: var(--gold);
+      letter-spacing: 0.05em;
+      padding-top: 12px;
+      border-top: 1px solid var(--line);
+    }
+
+    .plans-split {
+      display: grid;
+      grid-template-columns: 310px 1fr;
+      gap: 24px;
+      align-items: stretch;
+    }
+
+    .coldchain-panel {
+      background: transparent;
+      border: none;
+      border-right: 1px solid var(--line);
+      padding: 12px 24px 12px 4px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      gap: 10px;
+    }
+
+    .coldchain-pill {
+      display: inline-block;
+      background: transparent;
+      color: var(--gold);
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 0.16em;
+      padding: 0;
+      margin-bottom: 2px;
+    }
+
+    .coldchain-img-wrap {
+      width: 100%;
+      max-width: 268px;
+      background: transparent;
+      border: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .coldchain-img-wrap img {
+      width: 100%;
+      aspect-ratio: 829 / 1014;
+      object-fit: contain;
+      mix-blend-mode: multiply;
+    }
+
+    .coldchain-cap {
+      border-top: none;
+      padding-top: 4px;
+      width: 100%;
+    }
+
+    .coldchain-cap strong {
+      display: block;
+      font-size: 15.5px;
+      font-weight: 600;
+      color: var(--ink);
+      letter-spacing: 0.08em;
+      margin-bottom: 6px;
+    }
+
+    .coldchain-cap p {
+      font-size: 13px;
+      color: var(--ink-muted);
+      line-height: 1.65;
+    }
+
+    .plan-ledger {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .plan-card {
+      position: relative;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 20px 22px;
+      display: grid;
+      grid-template-columns: 58px 1fr auto;
+      gap: 18px;
+      align-items: center;
+      transition: all 0.22s ease;
+    }
+
+    .plan-card:hover {
+      border-color: var(--gold);
+      box-shadow: var(--shadow);
+      transform: translateY(-1px);
+    }
+
+    .plan-card.featured {
+      border: 1.5px solid var(--gold);
+      background: #FFFDFA;
+      box-shadow: 0 10px 28px rgba(154, 107, 59, 0.09);
+    }
+
+    .gram-medallion {
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      border: 1.5px solid var(--gold);
+      background: #FDFBF7;
+      color: var(--gold);
+      font-size: 19px;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .plan-card.featured .gram-medallion {
+      background: var(--gold);
+      color: #FFFFFF;
+    }
+
+    .plan-info {
+      min-width: 0;
+    }
+
+    .plan-head-line {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 4px;
+    }
+
+    .plan-name {
+      font-size: 18px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      color: var(--ink);
+    }
+
+    .plan-badge {
+      background: var(--gold);
+      color: #FFFFFF;
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      padding: 2px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .plan-desc {
+      font-size: 13.5px;
+      color: var(--ink-muted);
+      margin-bottom: 6px;
+    }
+
+    .plan-total {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--gold);
+      letter-spacing: 0.03em;
+    }
+
+    .plan-action-col {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      flex-shrink: 0;
+    }
+
+    .plan-avg {
+      text-align: right;
+    }
+
+    .plan-avg small {
+      display: block;
+      font-size: 11px;
+      color: var(--ink-light);
+      letter-spacing: 0.06em;
+    }
+
+    .plan-avg strong {
+      font-size: 23px;
+      font-weight: 600;
+      color: var(--gold);
+      line-height: 1.1;
+      white-space: nowrap;
+    }
+
+    .series-panel {
+      display: none;
+    }
+
+    .series-panel.active {
+      display: block;
+    }
+
+    /* SGS Proof Section */
+    .sgs-sec {
+      padding: 64px 0;
+      background: var(--bg-soft);
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .sgs-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 38px;
+      align-items: center;
+    }
+
+    .sgs-photo {
+      border: 1px solid var(--line-strong);
+      padding: 8px;
+      background: var(--surface);
+    }
+
+    .sgs-photo img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+    }
+
+    .sgs-list {
+      margin-top: 18px;
+      border-top: 1px solid var(--line-strong);
+    }
+
+    .sgs-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 14px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--line);
+      font-size: 14.5px;
+    }
+
+    .sgs-row .metric {
+      color: var(--ink);
+      font-weight: 500;
+    }
+
+    .sgs-row .val {
+      color: var(--gold);
+      font-weight: 600;
+      text-align: right;
+    }
+
+    .sgs-row .code {
+      display: block;
+      font-size: 11.5px;
+      color: var(--ink-light);
+      font-weight: 400;
+    }
+
+    /* Order Section */
+    .order-sec {
+      padding: 70px 0 76px;
+    }
+
+    .order-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    .order-card, .bank-card {
+      background: var(--surface);
+      border: 1px solid var(--line-strong);
+      border-radius: var(--radius);
+      padding: 30px 28px;
+      box-shadow: var(--shadow);
+    }
+
+    .order-card h3, .bank-card h3 {
+      font-size: 19px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      margin-bottom: 18px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    .form-group.full {
+      grid-column: 1 / -1;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 13.5px;
+      font-weight: 500;
+      color: var(--ink);
+      margin-bottom: 6px;
+      letter-spacing: 0.04em;
+    }
+
+    .req {
+      color: #B4532A;
+      margin-left: 3px;
+    }
+
+    .form-control {
+      width: 100%;
+      font-family: 'Noto Serif TC', serif;
+      font-size: 14.5px;
+      color: var(--ink);
+      background: #FCF9F4;
+      border: 1px solid rgba(182, 150, 108, 0.55);
+      border-radius: 6px;
+      padding: 11px 13px;
+      transition: border-color 0.2s ease;
+    }
+
+    .form-control:focus {
+      outline: none;
+      border-color: var(--gold);
+      background: #FFFFFF;
+    }
+
+    .summary-strip {
+      background: #FBF6EE;
+      border: 1px solid var(--line-strong);
+      border-radius: 8px;
+      padding: 16px 18px;
+      margin: 18px 0 22px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .summary-strip .sum-lbl {
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+
+    .summary-strip .sum-val {
+      font-size: 24px;
+      font-weight: 600;
+      color: var(--gold);
+    }
+
+    .bank-detail {
+      background: #FAF6EE;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 16px 18px;
+      margin-bottom: 16px;
+      font-size: 14px;
+    }
+
+    .bank-detail div {
+      margin-bottom: 6px;
+    }
+
+    .bank-detail div:last-child {
+      margin-bottom: 0;
+    }
+
+    .bank-acct {
+      font-size: 18px;
+      font-weight: 600;
+      color: var(--gold);
+      letter-spacing: 0.06em;
+    }
+
+    .copy-feedback {
+      font-size: 12.5px;
+      color: var(--gold);
+      margin-left: 8px;
+      opacity: 0;
+      transition: opacity 0.2s ease;
+    }
+
+    .copy-feedback.show {
+      opacity: 1;
+    }
+
+    .bank-note {
+      font-size: 13px;
+      color: var(--ink-muted);
+      line-height: 1.7;
+      margin-bottom: 18px;
+    }
+
+    .line-box {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding-top: 16px;
+      border-top: 1px solid var(--line);
+    }
+
+    .line-box img {
+      width: 76px;
+      height: 76px;
+      border: 1px solid var(--line);
+      padding: 4px;
+      background: #FFFFFF;
+    }
+
+    .line-box strong {
+      display: block;
+      font-size: 15px;
+      color: var(--ink);
+    }
+
+    .line-box span {
+      font-size: 12.5px;
+      color: var(--ink-muted);
+    }
+
+    /* Footer */
+    .site-footer {
+      background: #463222;
+      color: #DFD4C5;
+      padding: 42px 0;
+      font-size: 13px;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .footer-brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .footer-brand img {
+      width: 46px;
+      height: 46px;
+      background: #FAF6EE;
+      border-radius: 50%;
+      padding: 4px;
+    }
+
+    .footer-meta {
+      line-height: 1.8;
+      color: #C7B9A5;
+    }
+
+    /* Confirmation Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(36, 26, 18, 0.56);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 100;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-box {
+      background: #FFFFFF;
+      border: 1px solid var(--line-strong);
+      border-radius: 12px;
+      max-width: 500px;
+      width: 100%;
+      padding: 30px 26px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.22);
+    }
+
+    .modal-box h3 {
+      font-size: 20px;
+      color: var(--ink);
+      margin-bottom: 10px;
+      letter-spacing: 0.08em;
+    }
+
+    .modal-summary {
+      background: #FAF6EE;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 14px 16px;
+      font-size: 13.5px;
+      color: var(--ink-muted);
+      white-space: pre-line;
+      margin: 14px 0 18px;
+      max-height: 230px;
+      overflow-y: auto;
+    }
+
+    .modal-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: flex-end;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .hero-grid,
+      .series-banner,
+      .sgs-grid,
+      .order-grid {
+        grid-template-columns: 1fr;
+      }
+      .pillars-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .plans-split {
+        grid-template-columns: 1fr;
+      }
+      .coldchain-panel {
+        border-right: none;
+        padding: 4px 0 14px;
+      }
+      .coldchain-img-wrap {
+        max-width: 260px;
+      }
+      .series-banner-body {
+        padding: 22px 22px 26px;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .nav-links a:not(.btn) {
+        display: none;
+      }
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+      .hero {
+        padding: 32px 0 36px;
+      }
+      .order-card, .bank-card {
+        padding: 22px 18px;
+      }
+      .plan-card {
+        grid-template-columns: 48px 1fr;
+        gap: 12px 14px;
+        padding: 18px 16px;
+      }
+      .gram-medallion {
+        width: 48px;
+        height: 48px;
+        font-size: 16px;
+      }
+      .plan-action-col {
+        grid-column: 1 / -1;
+        justify-content: space-between;
+        padding-top: 12px;
+        border-top: 1px solid var(--line);
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#" class="brand-link">
+        <img src="assets/logo.png" alt="郡月行燕窩標誌" />
+        <span class="brand-title">郡月行燕窩</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#plans">月配方案</a>
+        <a href="#sgs">SGS 檢驗</a>
+        <a href="#order" class="btn btn-primary btn-sm">立即預約</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="en-eyebrow">JUNYUEXING · 30-DAY FRESH STEWED NEST</div>
+          <h1>不加糖、不添膠，<br />每天早晨開蓋即享的鮮燉純粹</h1>
+          <p class="hero-lead">
+            每瓶 100ml 純水低溫鮮燉、無防腐劑與化學膠質。提供「原盞御選」與「輕享日常」雙系列 30 日月配，全程低溫冷鏈直送，最多可分 2 次免運配送。
+          </p>
+          <div class="hero-highlights">
+            <span>每瓶 100ml 純粹零糖</span>
+            <span>冷藏賞味期 45 天</span>
+            <span>SGS 五項零檢出</span>
+            <span>已投保 2,000 萬產品責任險</span>
+          </div>
+          <div class="hero-actions">
+            <a href="#plans" class="btn btn-primary">挑選 30 日月配方案</a>
+            <a href="#order" class="btn btn-outline">直接填寫預約單</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img src="assets/hero_premium.jpg" alt="郡月行鮮燉燕窩白瓷碗實拍" />
+          <div class="hero-caption">
+            <span>原盞御選・手工乾挑實秤鮮燉</span>
+            <span>30 BOTTLES / MONTH</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Four Core Pillars -->
+    <section class="pillars">
+      <div class="container pillars-grid">
+        <div class="pillar-item">
+          <svg class="pillar-icon" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+            <path d="M7.5,18.5 C7.5,27.8 13.0,32.5 20.0,32.5 C27.0,32.5 32.5,27.8 32.5,18.5 C28.6,21.4 24.5,22.4 20.0,22.4 C15.5,22.4 11.4,21.4 7.5,18.5 Z" fill="#C89F7B" fill-opacity="0.18" stroke="#9A6B3B" stroke-width="1.35" stroke-linejoin="round"/>
+            <path d="M11.0,24.0 C14.8,26.6 25.2,26.6 29.0,24.0" fill="none" stroke="#9A6B3B" stroke-width="1.05" stroke-linecap="round"/>
+            <path d="M13.5,27.8 C16.6,29.5 23.4,29.5 26.5,27.8" fill="none" stroke="#B6966C" stroke-width="0.95" stroke-linecap="round"/>
+            <path d="M20.0,8.2 L20.0,14.2 M17.0,11.2 L23.0,11.2" stroke="#B6966C" stroke-width="1.15" stroke-linecap="round"/>
+            <circle cx="27.2" cy="12.0" r="1.0" fill="#C89F7B"/>
+          </svg>
+          <div class="pillar-title">乾燕實秤入瓶</div>
+          <div class="pillar-desc">每日定量 2g 至 5g 乾貨實秤鮮燉，克數公開透明。</div>
+        </div>
+        <div class="pillar-item">
+          <svg class="pillar-icon" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+            <path d="M9.5,21.5 L30.5,21.5 L29.0,30.2 C28.6,31.8 27.2,32.8 25.4,32.8 L14.6,32.8 C12.8,32.8 11.4,31.8 11.0,30.2 Z" fill="#C89F7B" fill-opacity="0.18" stroke="#9A6B3B" stroke-width="1.35" stroke-linejoin="round"/>
+            <line x1="7.2" y1="21.5" x2="32.8" y2="21.5" stroke="#9A6B3B" stroke-width="1.35" stroke-linecap="round"/>
+            <path d="M11.8,21.5 C13.2,17.2 16.4,16.0 20.0,16.0 C23.6,16.0 26.8,17.2 28.2,21.5" fill="none" stroke="#9A6B3B" stroke-width="1.25"/>
+            <circle cx="20.0" cy="14.4" r="1.4" fill="none" stroke="#9A6B3B" stroke-width="1.15"/>
+            <path d="M15.8,12.2 C15.2,10.2 16.6,9.0 16.0,7.2" fill="none" stroke="#B6966C" stroke-width="1.05" stroke-linecap="round"/>
+            <path d="M24.2,12.2 C23.6,10.2 25.0,9.0 24.4,7.2" fill="none" stroke="#B6966C" stroke-width="1.05" stroke-linecap="round"/>
+          </svg>
+          <div class="pillar-title">零糖純水慢燉</div>
+          <div class="pillar-desc">100ml 純粹原味無糖配方，無防腐劑與化學膠質添加。</div>
+        </div>
+        <div class="pillar-item">
+          <svg class="pillar-icon" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+            <rect x="8.2" y="11.5" width="23.6" height="21.2" rx="2.6" fill="#C89F7B" fill-opacity="0.14" stroke="#9A6B3B" stroke-width="1.35"/>
+            <line x1="8.2" y1="17.8" x2="31.8" y2="17.8" stroke="#9A6B3B" stroke-width="1.15"/>
+            <line x1="14.5" y1="8.2" x2="14.5" y2="13.8" stroke="#9A6B3B" stroke-width="1.4" stroke-linecap="round"/>
+            <line x1="25.5" y1="8.2" x2="25.5" y2="13.8" stroke="#9A6B3B" stroke-width="1.4" stroke-linecap="round"/>
+            <text x="20.0" y="28.6" text-anchor="middle" font-family="Cinzel, serif" font-size="11.2" font-weight="600" fill="#9A6B3B">30</text>
+          </svg>
+          <div class="pillar-title">彈性冷鏈免運</div>
+          <div class="pillar-desc">全月 30 瓶享低溫免運，最多可分 2 次配送（第 3 次起另計運費）。</div>
+        </div>
+        <div class="pillar-item">
+          <svg class="pillar-icon" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+            <path d="M20.0,7.8 L31.2,12.0 L31.2,21.4 C31.2,27.8 26.4,32.2 20.0,34.4 C13.6,32.2 8.8,27.8 8.8,21.4 L8.8,12.0 Z" fill="#C89F7B" fill-opacity="0.18" stroke="#9A6B3B" stroke-width="1.35" stroke-linejoin="round"/>
+            <polyline points="14.8,20.8 18.6,24.6 25.6,16.8" fill="none" stroke="#9A6B3B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <div class="pillar-title">SGS 五項零檢出</div>
+          <div class="pillar-desc">唾液酸 16.53%、18 種胺基酸實測，檢驗報告公開透明。</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dual-Series Plans -->
+    <section id="plans" class="plans-sec">
+      <div class="container">
+        <div class="sec-head">
+          <div class="en-eyebrow">MONTHLY SUBSCRIPTION PLANS</div>
+          <h2>雙系列 30 日鮮燉月配</h2>
+          <p>依您偏好的口感層次與日常預算自由選擇，全系列享有同等 SGS 食安標準與冷鏈免運服務。</p>
+        </div>
+
+        <div class="series-tabs" role="tablist">
+          <button class="series-tab active" data-series="premium" type="button">
+            <strong>原盞御選系列</strong>
+            <span>完整長絲彈潤｜NT$ 18,000 起</span>
+          </button>
+          <button class="series-tab" data-series="daily" type="button">
+            <strong>輕享日常系列</strong>
+            <span>細緻滑順好入口｜NT$ 9,000 起</span>
+          </button>
+        </div>
+
+        <!-- Premium Series Panel -->
+        <div id="panel-premium" class="series-panel active">
+          <div class="series-banner">
+            <img src="assets/hero_premium.jpg" alt="原盞御選系列白瓷碗實拍" />
+            <div class="series-banner-body">
+              <div class="en-eyebrow">PREMIUM NEST SERIES</div>
+              <h3>郡月行・原盞御選</h3>
+              <p>每一匙，都舀得起完整盞形。手工乾挑完整原盞、每瓶 3g 至 5g 實秤鮮燉，長絲厚實微彈，適合重視口感層次的熟客、孕期與長輩深度補養。</p>
+              <div class="series-spec-note">每瓶 100ml 純粹零糖・全月 30 瓶・冷藏賞味 45 天</div>
+            </div>
+          </div>
+
+          <div class="plans-split">
+            <aside class="coldchain-panel">
+              <div class="coldchain-pill">30 瓶冷鏈免運</div>
+              <div class="coldchain-img-wrap">
+                <img src="assets/cooler_overhead.jpg" alt="郡月行專屬香檳金 12 瓶格層保冷袋與冰寶俯拍" />
+              </div>
+              <div class="coldchain-cap">
+                <strong>專屬保冷袋低溫直送</strong>
+                <p>依飲用節奏最多分 2 次免運配送<br />獨立防撞格層搭冰寶，全程鎖住剛燉鮮度</p>
+              </div>
+            </aside>
+
+            <div class="plan-ledger">
+              <article class="plan-card">
+                <div class="gram-medallion">3g</div>
+                <div class="plan-info">
+                  <div class="plan-head-line">
+                    <div class="plan-name">經典滋養</div>
+                  </div>
+                  <div class="plan-desc">清潤微彈、絲縷分明，晨間空腹開蓋即享。</div>
+                  <div class="plan-total">NT$ 18,000（30 瓶）</div>
+                </div>
+                <div class="plan-action-col">
+                  <div class="plan-avg"><small>平均單入</small><strong>NT$ 600</strong></div>
+                  <button class="btn btn-outline btn-sm select-plan-btn" type="button" data-plan="premium_3g">選擇方案</button>
+                </div>
+              </article>
+
+              <article class="plan-card featured">
+                <div class="gram-medallion">4g</div>
+                <div class="plan-info">
+                  <div class="plan-head-line">
+                    <div class="plan-name">溫潤升級</div>
+                    <span class="plan-badge">熟客首選</span>
+                  </div>
+                  <div class="plan-desc">厚實長絲、滿口滑潤，老客回購第一黃金濃度。</div>
+                  <div class="plan-total">NT$ 21,000（30 瓶）</div>
+                </div>
+                <div class="plan-action-col">
+                  <div class="plan-avg"><small>平均單入</small><strong>NT$ 700</strong></div>
+                  <button class="btn btn-primary btn-sm select-plan-btn" type="button" data-plan="premium_4g">選擇方案</button>
+                </div>
+              </article>
+
+              <article class="plan-card">
+                <div class="gram-medallion">5g</div>
+                <div class="plan-info">
+                  <div class="plan-head-line">
+                    <div class="plan-name">豐韻滿盞</div>
+                  </div>
+                  <div class="plan-desc">高克數飽滿原盞，孕期產後與孝親補養首選。</div>
+                  <div class="plan-total">NT$ 24,000（30 瓶）</div>
+                </div>
+                <div class="plan-action-col">
+                  <div class="plan-avg"><small>平均單入</small><strong>NT$ 800</strong></div>
+                  <button class="btn btn-outline btn-sm select-plan-btn" type="button" data-plan="premium_5g">選擇方案</button>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <!-- Daily Series Panel -->
+        <div id="panel-daily" class="series-panel">
+          <div class="series-banner">
+            <img src="assets/hero_daily.jpg" alt="輕享日常系列晨光玻璃瓶與金匙實拍" />
+            <div class="series-banner-body">
+              <div class="en-eyebrow">DAILY RITUAL SERIES</div>
+              <h3>郡月行・輕享日常</h3>
+              <p>每天 300 元起，不用挑日子也能天天喝。質地細緻綿滑、開瓶即飲，專為小資族群與忙碌上班族設計的無負擔 30 日鮮燉月配。</p>
+              <div class="series-spec-note">每瓶 100ml 純粹零糖・全月 30 瓶・專屬保冷袋低溫宅配</div>
+            </div>
+          </div>
+
+          <div class="plans-split">
+            <aside class="coldchain-panel">
+              <div class="coldchain-pill">30 瓶冷鏈免運</div>
+              <div class="coldchain-img-wrap">
+                <img src="assets/cooler_overhead.jpg" alt="郡月行專屬香檳金 12 瓶格層保冷袋與冰寶俯拍" />
+              </div>
+              <div class="coldchain-cap">
+                <strong>專屬保冷袋低溫直送</strong>
+                <p>依飲用節奏最多分 2 次免運配送<br />獨立防撞格層搭冰寶，全程鎖住剛燉鮮度</p>
+              </div>
+            </aside>
+
+            <div class="plan-ledger">
+              <article class="plan-card">
+                <div class="gram-medallion">2g</div>
+                <div class="plan-info">
+                  <div class="plan-head-line">
+                    <div class="plan-name">輕盈初體驗</div>
+                  </div>
+                  <div class="plan-desc">清透順口零負擔，無痛開啟月配第一瓶。</div>
+                  <div class="plan-total">NT$ 9,000（30 瓶）</div>
+                </div>
+                <div class="plan-action-col">
+                  <div class="plan-avg"><small>平均單入</small><strong>NT$ 300</strong></div>
+                  <button class="btn btn-outline btn-sm select-plan-btn" type="button" data-plan="daily_2g">選擇方案</button>
+                </div>
+              </article>
+
+              <article class="plan-card">
+                <div class="gram-medallion">3g</div>
+                <div class="plan-info">
+                  <div class="plan-head-line">
+                    <div class="plan-name">輕享入門</div>
+                  </div>
+                  <div class="plan-desc">綿密滑順、晨間即飲，忙碌上班族首選。</div>
+                  <div class="plan-total">NT$ 12,000（30 瓶）</div>
+                </div>
+                <div class="plan-action-col">
+                  <div class="plan-avg"><small>平均單入</small><strong>NT$ 400</strong></div>
+                  <button class="btn btn-outline btn-sm select-plan-btn" type="button" data-plan="daily_3g">選擇方案</button>
+                </div>
+              </article>
+
+              <article class="plan-card featured">
+                <div class="gram-medallion">4g</div>
+                <div class="plan-info">
+                  <div class="plan-head-line">
+                    <div class="plan-name">日常升級</div>
+                    <span class="plan-badge">人氣推薦</span>
+                  </div>
+                  <div class="plan-desc">細緻濃潤、口感飽滿，高 CP 值回購首選。</div>
+                  <div class="plan-total">NT$ 15,000（30 瓶）</div>
+                </div>
+                <div class="plan-action-col">
+                  <div class="plan-avg"><small>平均單入</small><strong>NT$ 500</strong></div>
+                  <button class="btn btn-primary btn-sm select-plan-btn" type="button" data-plan="daily_4g">選擇方案</button>
+                </div>
+              </article>
+
+              <article class="plan-card">
+                <div class="gram-medallion">5g</div>
+                <div class="plan-info">
+                  <div class="plan-head-line">
+                    <div class="plan-name">飽滿奢享</div>
+                  </div>
+                  <div class="plan-desc">高克數濃郁綿滑，全月充沛滋養一次備齊。</div>
+                  <div class="plan-total">NT$ 18,000（30 瓶）</div>
+                </div>
+                <div class="plan-action-col">
+                  <div class="plan-avg"><small>平均單入</small><strong>NT$ 600</strong></div>
+                  <button class="btn btn-outline btn-sm select-plan-btn" type="button" data-plan="daily_5g">選擇方案</button>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SGS Lab Proof -->
+    <section id="sgs" class="sgs-sec">
+      <div class="container sgs-grid">
+        <div class="sgs-photo">
+          <img src="assets/macro_nest.jpg" alt="金匙舀起郡月行鮮燉燕窩近拍" />
+        </div>
+        <div>
+          <div class="en-eyebrow">VERIFIED SGS LAB TRANSPARENCY</div>
+          <h2 style="font-size: 26px; font-weight: 600; letter-spacing: 0.1em; margin: 8px 0 10px;">五份 SGS 檢驗公開透明</h2>
+          <p style="font-size: 14.5px; color: var(--ink-muted);">
+            每一批原料皆通過台灣 SGS 專業檢驗，無漂白、無雙氧水、無重金屬檢出，並投保 2,000 萬產品責任險，讓每日入口的純粹有據可查。
+          </p>
+          <div class="sgs-list">
+            <div class="sgs-row">
+              <span class="metric">天然唾液酸含量（HPLC-UV）</span>
+              <span class="val">16.530 g/100g<span class="code">報告編號 AFA25500559</span></span>
+            </div>
+            <div class="sgs-row">
+              <span class="metric">18 種水解胺基酸總量</span>
+              <span class="val">512,909 ppm<span class="code">報告編號 AFA25403898</span></span>
+            </div>
+            <div class="sgs-row">
+              <span class="metric">重金屬（鉛、砷、鎘、汞）</span>
+              <span class="val">全項未檢出<span class="code">報告編號 AFA25500561</span></span>
+            </div>
+            <div class="sgs-row">
+              <span class="metric">二氧化硫（無漂白承諾）</span>
+              <span class="val">未檢出<span class="code">報告編號 AFA25403896</span></span>
+            </div>
+            <div class="sgs-row">
+              <span class="metric">過氧化氫（無雙氧水承諾）</span>
+              <span class="val">未檢出<span class="code">報告編號 AFA25403897</span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Order & Bank Transfer Section -->
+    <section id="order" class="order-sec">
+      <div class="container">
+        <div class="sec-head">
+          <div class="en-eyebrow">ONLINE RESERVATION</div>
+          <h2>30 日鮮燉月配・線上預約訂購</h2>
+          <p>填寫下方預約資訊並送出後，請加入官方 LINE（@491vqjly），由品牌主理人 Julia 親自與您核對款項與鮮燉配送日期。</p>
+        </div>
+
+        <div class="order-grid">
+          <form id="orderForm" class="order-card">
+            <h3>填寫訂購與冷鏈配送資訊</h3>
+            <div class="form-grid">
+              <div class="form-group full">
+                <label for="planSelect">訂購方案（每組 30 瓶・100ml 純粹零糖）<span class="req">*</span></label>
+                <select id="planSelect" name="plan" class="form-control" required>
+                  <option value="premium_3g">【原盞御選】經典滋養・3g（30 瓶）／NT$ 18,000（平均 NT$ 600／瓶）</option>
+                  <option value="premium_4g" selected>【原盞御選】溫潤升級・4g（30 瓶）／NT$ 21,000（平均 NT$ 700／瓶｜熟客首選）</option>
+                  <option value="premium_5g">【原盞御選】豐韻滿盞・5g（30 瓶）／NT$ 24,000（平均 NT$ 800／瓶）</option>
+                  <option value="daily_2g">【輕享日常】輕盈初體驗・2g（30 瓶）／NT$ 9,000（平均 NT$ 300／瓶）</option>
+                  <option value="daily_3g">【輕享日常】輕享入門・3g（30 瓶）／NT$ 12,000（平均 NT$ 400／瓶）</option>
+                  <option value="daily_4g">【輕享日常】日常升級・4g（30 瓶）／NT$ 15,000（平均 NT$ 500／瓶｜人氣推薦）</option>
+                  <option value="daily_5g">【輕享日常】飽滿奢享・5g（30 瓶）／NT$ 18,000（平均 NT$ 600／瓶）</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="qtyInput">訂購組數<span class="req">*</span></label>
+                <input id="qtyInput" name="qty" type="number" min="1" max="20" value="1" class="form-control" required />
+              </div>
+
+              <div class="form-group">
+                <label for="shipMode">冷鏈配送方式<span class="req">*</span></label>
+                <select id="shipMode" name="shipMode" class="form-control" required>
+                  <option value="一次冷鏈直送（30 瓶・免運）">一次冷鏈直送（30 瓶・免運）</option>
+                  <option value="分 2 次冷鏈配送（各 15 瓶・兩次皆免運）">分 2 次冷鏈配送（各 15 瓶・兩次皆免運）</option>
+                  <option value="需分 3 次以上配送（第 3 次起另計運費）">需分 3 次以上配送（第 3 次起另計運費）</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="firstDate">希望「首次」冷鏈到貨日</label>
+                <input id="firstDate" name="firstDate" type="date" class="form-control" />
+              </div>
+
+              <div class="form-group">
+                <label for="timeSlot">希望收貨時段<span class="req">*</span></label>
+                <select id="timeSlot" name="timeSlot" class="form-control" required>
+                  <option value="不指定">不指定</option>
+                  <option value="13:00 前（上午）">13:00 前（上午）</option>
+                  <option value="14:00 至 18:00（下午）">14:00 至 18:00（下午）</option>
+                </select>
+              </div>
+
+              <div class="form-group full">
+                <label for="secondDateNote">若選擇「分 2 次配送」，第二次希望寄送日期或備註</label>
+                <input id="secondDateNote" name="secondDateNote" type="text" placeholder="可留空，後續於官方 LINE 通知即可" class="form-control" />
+              </div>
+
+              <div class="form-group">
+                <label for="customerName">收件人姓名<span class="req">*</span></label>
+                <input id="customerName" name="customerName" type="text" placeholder="請填寫真實姓名" class="form-control" required />
+              </div>
+
+              <div class="form-group">
+                <label for="customerPhone">聯絡手機號碼<span class="req">*</span></label>
+                <input id="customerPhone" name="customerPhone" type="tel" placeholder="例如：0912-345-678" class="form-control" required />
+              </div>
+
+              <div class="form-group full">
+                <label for="customerAddress">冷鏈宅配收件地址<span class="req">*</span></label>
+                <input id="customerAddress" name="customerAddress" type="text" placeholder="請填寫完整縣市、區域、郵遞區號與門牌樓層" class="form-control" required />
+              </div>
+
+              <div class="form-group">
+                <label for="lineName">您的 LINE 名稱或 ID<span class="req">*</span></label>
+                <input id="lineName" name="lineName" type="text" placeholder="方便核對匯款與通知出貨" class="form-control" required />
+              </div>
+
+              <div class="form-group">
+                <label for="paymentStatus">目前付款狀態<span class="req">*</span></label>
+                <select id="paymentStatus" name="paymentStatus" class="form-control" required>
+                  <option value="尚未匯款（先送出預約單，待 LINE 確認後匯款）">尚未匯款（先送出預約單，待 LINE 確認後匯款）</option>
+                  <option value="已完成匯款（已填寫帳號後五碼）">已完成匯款（已填寫帳號後五碼）</option>
+                </select>
+              </div>
+
+              <div class="form-group full">
+                <label for="lastFiveDigits">匯款帳號後五碼（已匯款者請填寫）</label>
+                <input id="lastFiveDigits" name="lastFiveDigits" type="text" maxlength="10" placeholder="例如：12345（尚未匯款可留空）" class="form-control" />
+              </div>
+
+              <div class="form-group full">
+                <label for="remarks">其他備註事項</label>
+                <textarea id="remarks" name="remarks" rows="2" placeholder="如管理室可代收冷藏、發票統編需求等" class="form-control"></textarea>
+              </div>
+            </div>
+
+            <div class="summary-strip">
+              <div>
+                <div class="sum-lbl" id="summaryText">【原盞御選】溫潤升級・4g（30 瓶）× 1 組</div>
+                <div class="sum-lbl" style="font-size: 12px; margin-top: 2px;">含最多 2 次低溫冷鏈免運配送</div>
+              </div>
+              <div class="sum-val" id="summaryTotal">NT$ 21,000</div>
+            </div>
+
+            <button id="submitBtn" type="submit" class="btn btn-primary" style="width: 100%; padding: 14px;">
+              送出 30 日月配預約單
+            </button>
+          </form>
+
+          <!-- Right Sidebar: Official Company Bank Info & LINE -->
+          <aside class="bank-card">
+            <h3>公司官方匯款帳戶</h3>
+            <div class="bank-detail">
+              <div><strong>銀行名稱：</strong>臺灣新光商業銀行 桃園分行</div>
+              <div><strong>銀行代碼：</strong>103</div>
+              <div><strong>戶　　名：</strong>郡月行國際有限公司</div>
+              <div><strong>帳　　號：</strong><span class="bank-acct" id="bankAccount">0231-10-100411-5</span></div>
+            </div>
+            <div style="margin-bottom: 16px;">
+              <button type="button" id="copyAcctBtn" class="btn btn-outline btn-sm">一鍵複製帳號</button>
+              <span id="copyFeedback" class="copy-feedback">已複製帳號！</span>
+            </div>
+            <p class="bank-note">
+              您可先完成轉帳並於左側填入後五碼；若希望先與主理人確認鮮燉排程與到貨日期再付款，也可直接選擇「尚未匯款」送出預約單，零風險最安心。
+            </p>
+            <div class="line-box">
+              <img src="assets/line_qr.svg" alt="郡月行官方 LINE @491vqjly 行動條碼" />
+              <div>
+                <strong>官方 LINE：@491vqjly</strong>
+                <span>送出預約單後請加好友並告知收件人姓名，由品牌主理人 Julia 親自為您對帳與安排出貨。</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo.png" alt="郡月行燕窩標誌" />
+        <div>
+          <div style="font-size: 16px; letter-spacing: 0.14em; color: #FFFFFF; margin-bottom: 2px;">郡月行燕窩</div>
+          <div style="font-size: 12px; color: #C7B9A5;">郡月行國際有限公司｜統一編號 93526297</div>
+        </div>
+      </div>
+      <div class="footer-meta">
+        <div>品牌主理人 Julia｜客服專線 0935-013-134｜官方 LINE @491vqjly</div>
+        <div>地址：台北市中正區忠孝西路一段 72 號 7 樓之 11｜已投保 2,000 萬產品責任險</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Order Confirmation Modal -->
+  <div id="confirmModal" class="modal-backdrop" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <h3 id="modalTitle">已收到您的月配預約單</h3>
+      <p id="modalDesc" style="font-size: 14px; color: var(--ink-muted);">
+        請複製下方預約摘要並傳送至官方 LINE（@491vqjly），由主理人 Julia 盡速為您確認鮮燉排程。
+      </p>
+      <div id="modalSummary" class="modal-summary"></div>
+      <div class="modal-actions">
+        <button type="button" id="copyOrderBtn" class="btn btn-outline btn-sm">複製預約摘要</button>
+        <a id="openLineBtn" href="https://line.me/R/ti/p/@491vqjly" target="_blank" rel="noopener" class="btn btn-primary btn-sm">前往官方 LINE</a>
+        <button type="button" id="closeModalBtn" class="btn btn-sm" style="background: #EFE7DB; color: var(--ink);">關閉</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    /**
+     * 部署說明：
+     * 請在公司 Google Sheet 的 Apps Script 部署 order_backend.gs 為 Web App 後，
+     * 將產生的網址貼入下方 APPS_SCRIPT_URL（保留單引號）。
+     * 若留空，網頁將以「預覽／LINE 預約模式」運作，方便先給品牌端測試整體流程。
+     */
+    const APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbz7Tkr_wsO52uVmUh_pTNk0kY10UuQvfdIobjeITHVwZzMFg2qJtEQodz5Bhr2w5woc/exec';
+
+    const PLANS = {
+      premium_3g: { label: '【原盞御選】經典滋養・3g（30 瓶）', price: 18000, avg: 600 },
+      premium_4g: { label: '【原盞御選】溫潤升級・4g（30 瓶）', price: 21000, avg: 700 },
+      premium_5g: { label: '【原盞御選】豐韻滿盞・5g（30 瓶）', price: 24000, avg: 800 },
+      daily_2g:   { label: '【輕享日常】輕盈初體驗・2g（30 瓶）', price: 9000,  avg: 300 },
+      daily_3g:   { label: '【輕享日常】輕享入門・3g（30 瓶）', price: 12000, avg: 400 },
+      daily_4g:   { label: '【輕享日常】日常升級・4g（30 瓶）', price: 15000, avg: 500 },
+      daily_5g:   { label: '【輕享日常】飽滿奢享・5g（30 瓶）', price: 18000, avg: 600 }
+    };
+
+    // Series Tabs
+    document.querySelectorAll('.series-tab').forEach(tab => {
+      tab.addEventListener('click', () => {
+        document.querySelectorAll('.series-tab').forEach(t => t.classList.remove('active'));
+        document.querySelectorAll('.series-panel').forEach(p => p.classList.remove('active'));
+        tab.classList.add('active');
+        document.getElementById('panel-' + tab.dataset.series).classList.add('active');
+      });
+    });
+
+    // Live Subtotal Calculation
+    const planSelect = document.getElementById('planSelect');
+    const qtyInput = document.getElementById('qtyInput');
+    const summaryText = document.getElementById('summaryText');
+    const summaryTotal = document.getElementById('summaryTotal');
+
+    function updateSummary() {
+      const plan = PLANS[planSelect.value];
+      const qty = Math.max(1, parseInt(qtyInput.value, 10) || 1);
+      const total = plan.price * qty;
+      summaryText.textContent = `${plan.label} × ${qty} 組`;
+      summaryTotal.textContent = `NT$ ${total.toLocaleString('zh-TW')}`;
+    }
+
+    planSelect.addEventListener('change', updateSummary);
+    qtyInput.addEventListener('input', updateSummary);
+    updateSummary();
+
+    // Quick select from plan cards
+    document.querySelectorAll('.select-plan-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        planSelect.value = btn.dataset.plan;
+        updateSummary();
+        document.getElementById('order').scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+
+    // Copy bank account
+    const copyAcctBtn = document.getElementById('copyAcctBtn');
+    const copyFeedback = document.getElementById('copyFeedback');
+    copyAcctBtn.addEventListener('click', async () => {
+      const rawAcct = '0231101004115';
+      try {
+        await navigator.clipboard.writeText(rawAcct);
+      } catch (e) {
+        const tmp = document.createElement('textarea');
+        tmp.value = rawAcct;
+        document.body.appendChild(tmp);
+        tmp.select();
+        document.execCommand('copy');
+        tmp.remove();
+      }
+      copyFeedback.classList.add('show');
+      setTimeout(() => copyFeedback.classList.remove('show'), 2200);
+    });
+
+    // Form Submission
+    const orderForm = document.getElementById('orderForm');
+    const submitBtn = document.getElementById('submitBtn');
+    const confirmModal = document.getElementById('confirmModal');
+    const modalSummary = document.getElementById('modalSummary');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalDesc = document.getElementById('modalDesc');
+    let latestOrderText = '';
+
+    orderForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const plan = PLANS[planSelect.value];
+      const qty = Math.max(1, parseInt(qtyInput.value, 10) || 1);
+      const total = plan.price * qty;
+
+      const payload = {
+        timestamp: new Date().toLocaleString('zh-TW', { hour12: false }),
+        planLabel: plan.label,
+        qty: qty,
+        totalAmount: total,
+        shipMode: document.getElementById('shipMode').value,
+        firstDate: document.getElementById('firstDate').value || '未指定',
+        timeSlot: document.getElementById('timeSlot').value,
+        secondDateNote: document.getElementById('secondDateNote').value.trim() || '無',
+        customerName: document.getElementById('customerName').value.trim(),
+        customerPhone: document.getElementById('customerPhone').value.trim(),
+        customerAddress: document.getElementById('customerAddress').value.trim(),
+        lineName: document.getElementById('lineName').value.trim(),
+        paymentStatus: document.getElementById('paymentStatus').value,
+        lastFiveDigits: document.getElementById('lastFiveDigits').value.trim() || '尚未填寫',
+        remarks: document.getElementById('remarks').value.trim() || '無'
+      };
+
+      latestOrderText = [
+        '【郡月行燕窩｜30 日鮮燉月配預約單】',
+        `訂購方案：${payload.planLabel} × ${payload.qty} 組`,
+        `總金額：NT$ ${payload.totalAmount.toLocaleString('zh-TW')}`,
+        `配送方式：${payload.shipMode}`,
+        `希望首次到貨：${payload.firstDate}（${payload.timeSlot}）`,
+        `第二次配送備註：${payload.secondDateNote}`,
+        `收件人：${payload.customerName}｜${payload.customerPhone}`,
+        `收件地址：${payload.customerAddress}`,
+        `LINE 名稱/ID：${payload.lineName}`,
+        `付款狀態：${payload.paymentStatus}`,
+        `匯款後五碼：${payload.lastFiveDigits}`,
+        `其他備註：${payload.remarks}`
+      ].join('\n');
+
+      submitBtn.disabled = true;
+      submitBtn.textContent = '預約資料送出中...';
+
+      if (APPS_SCRIPT_URL) {
+        try {
+          await fetch(APPS_SCRIPT_URL, {
+            method: 'POST',
+            mode: 'no-cors',
+            headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+            body: JSON.stringify(payload)
+          });
+          modalTitle.textContent = '預約單已成功送出！';
+          modalDesc.textContent = '您的訂單已自動建檔。請點擊下方「前往官方 LINE」告知收件人姓名，由主理人 Julia 為您確認鮮燉排程。';
+        } catch (err) {
+          modalTitle.textContent = '請改由官方 LINE 完成預約';
+          modalDesc.textContent = '網路連線暫時不穩，請先點擊「複製預約摘要」後貼給官方 LINE（@491vqjly），我們將立即為您處理。';
+        }
+      } else {
+        modalTitle.textContent = '預約摘要已整理完成（預覽模式）';
+        modalDesc.textContent = '目前尚未綁定後端 Google Sheet 網址。您可以直接點擊「複製預約摘要」傳送至官方 LINE（@491vqjly）完成測試或訂購。';
+      }
+
+      modalSummary.textContent = latestOrderText;
+      confirmModal.classList.add('open');
+      submitBtn.disabled = false;
+      submitBtn.textContent = '送出 30 日月配預約單';
+    });
+
+    document.getElementById('copyOrderBtn').addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(latestOrderText);
+      } catch (e) {
+        const tmp = document.createElement('textarea');
+        tmp.value = latestOrderText;
+        document.body.appendChild(tmp);
+        tmp.select();
+        document.execCommand('copy');
+        tmp.remove();
+      }
+      document.getElementById('copyOrderBtn').textContent = '已複製摘要！';
+      setTimeout(() => {
+        document.getElementById('copyOrderBtn').textContent = '複製預約摘要';
+      }, 2000);
+    });
+
+    document.getElementById('closeModalBtn').addEventListener('click', () => {
+      confirmModal.classList.remove('open');
+    });
+  </script>
+</body>
+</html>

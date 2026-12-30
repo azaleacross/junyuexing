@@ -5,9 +5,22 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>郡月行燕窩｜30 日鮮燉月配・線上預約訂購</title>
   <meta name="description" content="郡月行燕窩 30 日鮮燉月配方案：原盞御選與輕享日常雙系列，100ml 純水零糖低溫鮮燉，通過 SGS 五項零檢出，享最多 2 次免運冷鏈配送。" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="zh_TW" />
+  <meta property="og:site_name" content="郡月行燕窩 JUNYUEXING" />
+  <meta property="og:title" content="郡月行燕窩｜30 日鮮燉月配・線上預約訂購" />
+  <meta property="og:description" content="100ml 純水零糖低溫鮮燉、無防腐劑與化學膠質。原盞御選與輕享日常雙系列 30 日月配，通過 SGS 五項零檢出，最多可分 2 次免運冷鏈配送。" />
+  <meta property="og:url" content="https://azaleacross.github.io/junyuexing/" />
+  <meta property="og:image" content="https://azaleacross.github.io/junyuexing/assets/web_hero_banner_pc.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="郡月行燕窩｜30 日鮮燉月配・線上預約訂購" />
+  <meta name="twitter:description" content="100ml 純水零糖低溫鮮燉，通過 SGS 五項零檢出，享最多 2 次免運冷鏈配送。" />
+  <meta name="twitter:image" content="https://azaleacross.github.io/junyuexing/assets/web_hero_banner_pc.jpg" />
+  <link rel="preload" as="image" href="assets/web_hero_banner_pc.jpg" media="(min-width: 769px)" />
+  <link rel="preload" as="image" href="assets/web_hero_main.jpg" media="(max-width: 768px)" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Noto+Serif+TC:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Noto+Serif+TC:wght@400;500;600&display=swap" rel="stylesheet" />
   <style>
     :root {
       --bg: #F8F4EC;
@@ -373,17 +386,47 @@
       color: var(--gold-text);
     }
 
+    /* Compact Series Comparison Guide */
+    .series-guide {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      max-width: 760px;
+      margin: 0 auto 24px;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .series-guide-col {
+      padding: 14px 20px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--ink-muted);
+      line-height: 1.6;
+    }
+
+    .series-guide-col:first-child {
+      border-right: 1px solid var(--line);
+    }
+
+    .series-guide-col strong {
+      display: block;
+      font-size: 14px;
+      color: var(--ink);
+      letter-spacing: 0.08em;
+      margin-bottom: 2px;
+    }
+
     .series-banner {
       display: grid;
       grid-template-columns: 1.05fr 1fr;
-      gap: 28px;
+      gap: 0;
       align-items: center;
-      background: var(--surface);
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
+      background: var(--bg-soft);
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      border-radius: 0;
       overflow: hidden;
-      margin-bottom: 26px;
-      box-shadow: var(--shadow);
+      margin-bottom: 28px;
     }
 
     .series-banner img {
@@ -395,7 +438,7 @@
     }
 
     .series-banner-body {
-      padding: 28px 32px 28px 8px;
+      padding: 32px 36px;
     }
 
     .series-banner-body h3 {
@@ -844,6 +887,134 @@
       color: var(--ink-muted);
     }
 
+    /* FAQ Accordion */
+    .faq-sec {
+      padding: 60px 0 12px;
+    }
+
+    .faq-list {
+      max-width: 780px;
+      margin: 0 auto;
+      border-top: 1px solid var(--line-strong);
+    }
+
+    .faq-item {
+      border-bottom: 1px solid var(--line);
+    }
+
+    .faq-item summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 18px 4px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      font-size: 15.5px;
+      font-weight: 500;
+      color: var(--ink);
+      letter-spacing: 0.04em;
+    }
+
+    .faq-item summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .faq-item summary::after {
+      content: "+";
+      font-family: 'Cinzel', serif;
+      font-size: 20px;
+      line-height: 1;
+      color: var(--gold-text);
+      flex-shrink: 0;
+      transition: transform 0.2s ease;
+    }
+
+    .faq-item[open] summary::after {
+      content: "−";
+    }
+
+    .faq-answer {
+      padding: 0 4px 18px;
+      font-size: 14.5px;
+      color: var(--ink-muted);
+      line-height: 1.8;
+    }
+
+    .faq-soft-cta {
+      text-align: center;
+      margin-top: 22px;
+      font-size: 14px;
+      color: var(--ink-muted);
+    }
+
+    .faq-soft-cta a {
+      color: var(--gold-text);
+      font-weight: 500;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    /* Conditional form fields */
+    .form-group.is-hidden {
+      display: none;
+    }
+
+    /* Soft conversion helper inside bank card */
+    .line-soft-cta {
+      display: inline-block;
+      margin-top: 12px;
+      font-size: 13px;
+      color: var(--gold-text);
+      font-weight: 500;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    /* Mobile Sticky Bottom CTA Bar */
+    .mobile-sticky-cta {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 45;
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 10px 16px calc(10px + env(safe-area-inset-bottom, 0px));
+      background: rgba(248, 244, 236, 0.96);
+      backdrop-filter: blur(10px);
+      border-top: 1px solid var(--line-strong);
+      box-shadow: 0 -8px 24px rgba(36, 26, 18, 0.08);
+      transform: translateY(100%);
+      transition: transform 0.24s ease;
+    }
+
+    .mobile-sticky-cta.visible {
+      transform: translateY(0);
+    }
+
+    .mobile-sticky-meta {
+      min-width: 0;
+    }
+
+    .mobile-sticky-meta small {
+      display: block;
+      font-size: 11px;
+      color: var(--ink-light);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .mobile-sticky-meta strong {
+      display: block;
+      font-size: 17px;
+      color: var(--gold-text);
+      line-height: 1.2;
+    }
+
     /* Footer */
     .site-footer {
       background: #463222;
@@ -1001,6 +1172,12 @@
       .hero-meta-bar {
         margin-top: 14px;
       }
+      .mobile-sticky-cta {
+        display: flex;
+      }
+      .site-footer {
+        padding-bottom: 92px;
+      }
     }
 
     @media (max-width: 640px) {
@@ -1016,6 +1193,13 @@
 
       .hero-actions .btn {
         flex: 1 1 100%;
+      }
+      .series-guide {
+        grid-template-columns: 1fr;
+      }
+      .series-guide-col:first-child {
+        border-right: none;
+        border-bottom: 1px solid var(--line);
       }
       .series-tab {
         padding: 12px 10px;
@@ -1062,6 +1246,7 @@
       <nav class="nav-links">
         <a href="#plans">月配方案</a>
         <a href="#sgs">SGS 檢驗</a>
+        <a href="#faq">常見問題</a>
         <a href="#order" class="btn btn-primary btn-sm">立即預約</a>
       </nav>
     </div>
@@ -1150,6 +1335,17 @@
         <div class="sec-head">
           <h2>雙系列 30 日鮮燉月配</h2>
           <p>依您偏好的口感層次與日常預算自由選擇，全系列享有同等 SGS 食安標準與冷鏈免運服務。</p>
+        </div>
+
+        <div class="series-guide" aria-label="雙系列選擇參考">
+          <div class="series-guide-col">
+            <strong>原盞御選（NT$ 18,000 起）</strong>
+            完整長絲、口感微彈厚實，適合熟客、孕產期與孝親補養
+          </div>
+          <div class="series-guide-col">
+            <strong>輕享日常（NT$ 9,000 起）</strong>
+            細緻滑順、每天 300 元起，適合小資族群與忙碌上班族
+          </div>
         </div>
 
         <div class="series-tabs" role="tablist" aria-label="月配系列切換">
@@ -1363,6 +1559,51 @@
       </div>
     </section>
 
+    <!-- FAQ Section -->
+    <section id="faq" class="faq-sec">
+      <div class="container">
+        <div class="sec-head">
+          <h2>常見問題</h2>
+          <p>整理訂購前最常詢問的保存、配送與食用細節，讓您安心挑選適合的月配節奏。</p>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>一定要每天喝嗎？如果沒喝完怎麼保存？</summary>
+            <div class="faq-answer">
+              不必勉強每天飲用，可依自身節奏調整。每瓶皆為獨立密封真空鮮燉，冷藏賞味期為 45 天；若擔心冰箱空間不足，建議選擇「分 2 次冷鏈配送」（各 15 瓶），兩次皆享免運優惠。
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>第一次訂購，建議從哪個系列與克數開始？</summary>
+            <div class="faq-answer">
+              重視完整長絲口感、微彈層次的熟客或孕產期／孝親需求，推薦從「原盞御選 4g」入門；希望每天零負擔、預算更親民的上班族或初次體驗者，推薦從「輕享日常 2g 或 4g」開始。
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>原味零糖會不會有腥味？是否可以自行調味？</summary>
+            <div class="faq-answer">
+              郡月行採用手工乾挑與純水低溫慢燉工藝，無漂白與化學膠質添加，呈現自然清透的蛋清清香。開蓋即可直接飲用，也可依個人喜好拌入少量蜂蜜、溫牛奶或紅棗枸杞茶享用。
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>分 2 次免運配送時，第二次寄送日期如何通知？</summary>
+            <div class="faq-answer">
+              預約單可先填寫預計需求，若暫時無法確定也沒關係，後續隨時透過官方 LINE（@491vqjly）告知主理人 Julia 希望出貨日期，確認排程後即會新鮮燉煮冷鏈寄出。
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>可以先送出預約單，確認排程後再匯款嗎？</summary>
+            <div class="faq-answer">
+              可以。預約單上的付款狀態預設為「尚未匯款」，送出後與官方 LINE 確認首次出貨日期再轉帳即可；若需要開立公司統編發票，請於備註欄留下抬頭與統一編號。
+            </div>
+          </details>
+        </div>
+        <div class="faq-soft-cta">
+          還不確定適合哪個克數或配送節奏？<a href="https://line.me/R/ti/p/@491vqjly" target="_blank" rel="noopener">加官方 LINE（@491vqjly）直接與主理人聊聊</a>
+        </div>
+      </div>
+    </section>
+
     <!-- Order & Bank Transfer Section -->
     <section id="order" class="order-sec">
       <div class="container">
@@ -1416,8 +1657,8 @@
                 </select>
               </div>
 
-              <div class="form-group full">
-                <label for="secondDateNote">若選擇「分 2 次配送」，第二次希望寄送日期或備註</label>
+              <div class="form-group full is-hidden" id="secondDateGroup">
+                <label for="secondDateNote">分批配送希望寄送日期或備註</label>
                 <input id="secondDateNote" name="secondDateNote" type="text" placeholder="可留空，後續於官方 LINE 通知即可" class="form-control" />
               </div>
 
@@ -1449,9 +1690,9 @@
                 </select>
               </div>
 
-              <div class="form-group full">
+              <div class="form-group full is-hidden" id="lastFiveGroup">
                 <label for="lastFiveDigits">匯款帳號後五碼（已匯款者請填寫）</label>
-                <input id="lastFiveDigits" name="lastFiveDigits" type="text" maxlength="10" placeholder="例如：12345（尚未匯款可留空）" class="form-control" />
+                <input id="lastFiveDigits" name="lastFiveDigits" type="text" maxlength="10" placeholder="例如：12345" class="form-control" />
               </div>
 
               <div class="form-group full">
@@ -1494,6 +1735,7 @@
               <div>
                 <strong>官方 LINE：@491vqjly</strong>
                 <span>送出預約單後請加好友並告知收件人姓名，由品牌主理人 Julia 親自為您對帳與安排出貨。</span>
+                <a class="line-soft-cta" href="https://line.me/R/ti/p/@491vqjly" target="_blank" rel="noopener">還不確定克數？先加 LINE 諮詢 →</a>
               </div>
             </div>
           </aside>
@@ -1517,6 +1759,14 @@
       </div>
     </div>
   </footer>
+
+  <div id="mobileStickyCta" class="mobile-sticky-cta" aria-label="快速預約列">
+    <div class="mobile-sticky-meta">
+      <small id="stickyPlanLabel">原盞御選・4g × 1 組</small>
+      <strong id="stickyPlanTotal">NT$ 21,000</strong>
+    </div>
+    <a href="#order" class="btn btn-primary btn-sm">立即預約</a>
+  </div>
 
   <!-- Order Confirmation Modal -->
   <div id="confirmModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
@@ -1573,12 +1823,56 @@
     const summaryText = document.getElementById('summaryText');
     const summaryTotal = document.getElementById('summaryTotal');
 
+    const stickyPlanLabel = document.getElementById('stickyPlanLabel');
+    const stickyPlanTotal = document.getElementById('stickyPlanTotal');
+
     function updateSummary() {
       const plan = PLANS[planSelect.value];
       const qty = Math.max(1, parseInt(qtyInput.value, 10) || 1);
       const total = plan.price * qty;
       summaryText.textContent = `${plan.label} × ${qty} 組`;
       summaryTotal.textContent = `NT$ ${total.toLocaleString('zh-TW')}`;
+      if (stickyPlanLabel && stickyPlanTotal) {
+        stickyPlanLabel.textContent = `${plan.label.replace('（30 瓶）', '')} × ${qty} 組`;
+        stickyPlanTotal.textContent = `NT$ ${total.toLocaleString('zh-TW')}`;
+      }
+    }
+
+    // Conditional Form Fields
+    const shipModeEl = document.getElementById('shipMode');
+    const secondDateGroup = document.getElementById('secondDateGroup');
+    const paymentStatusEl = document.getElementById('paymentStatus');
+    const lastFiveGroup = document.getElementById('lastFiveGroup');
+
+    function syncConditionalFields() {
+      const needsSplit = shipModeEl.value.includes('分 2 次') || shipModeEl.value.includes('3 次以上');
+      secondDateGroup.classList.toggle('is-hidden', !needsSplit);
+      const isPaid = paymentStatusEl.value.includes('已完成匯款');
+      lastFiveGroup.classList.toggle('is-hidden', !isPaid);
+    }
+
+    shipModeEl.addEventListener('change', syncConditionalFields);
+    paymentStatusEl.addEventListener('change', syncConditionalFields);
+    syncConditionalFields();
+
+    // Mobile Sticky Bottom CTA visibility (show after Hero, hide while inside #order)
+    const mobileStickyCta = document.getElementById('mobileStickyCta');
+    const heroEl = document.querySelector('.hero');
+    const orderEl = document.getElementById('order');
+    if ('IntersectionObserver' in window && mobileStickyCta && heroEl && orderEl) {
+      let heroVisible = true;
+      let orderVisible = false;
+      const renderSticky = () => {
+        mobileStickyCta.classList.toggle('visible', !heroVisible && !orderVisible);
+      };
+      new IntersectionObserver(([entry]) => {
+        heroVisible = entry.isIntersecting;
+        renderSticky();
+      }, { threshold: 0.15 }).observe(heroEl);
+      new IntersectionObserver(([entry]) => {
+        orderVisible = entry.isIntersecting;
+        renderSticky();
+      }, { threshold: 0.1 }).observe(orderEl);
     }
 
     planSelect.addEventListener('change', updateSummary);
